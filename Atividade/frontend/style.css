@@ -1,0 +1,85 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f0f8;
+    color: #333;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #5b2c83;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Parte principal */
+main {
+    width: 90%;
+    margin: 20px auto;
+}
+
+h2 {
+    color: #5b2c83;
+    text-align: center;
+}
+
+/* Mensagem */
+#mensagem {
+    background-color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+/* Fases */
+#grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+}
+
+#grid section {
+    background-color: #e8ddf1;
+    padding: 15px;
+}
+
+h3 {
+    color: #5b2c83;
+}
+
+/* Disciplinas */
+.lista-disciplinas p {
+    background-color: white;
+    padding: 10px;
+    border-left: 4px solid #74449b;
+}
+
+/* Rodapé */
+footer {
+    background-color: #5b2c83;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Ajuste para telas maiores */
+@media (min-width: 600px) {
+    #grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (min-width: 900px) {
+    #grid {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
